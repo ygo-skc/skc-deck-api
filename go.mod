@@ -11,7 +11,7 @@ require (
 	github.com/ygo-skc/skc-go/common/v3 v3.3.2
 	go.mongodb.org/mongo-driver/v2 v2.10.1
 	golang.org/x/net v0.64.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
